@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Community Yoga Session",
+      "type": "Fitness",
+      "date": "2025-08-20",
+      "location": "Cubbon Park, Bangalore",
+      "host": "Yoga with Anu",
+      "description": "Join us for a peaceful morning yoga session surrounded by nature in the heart of Bangalore. All skill levels welcome — mats provided!"
+    },
+    {
+      "id": 2,
+      "title": "Beginner Guitar Workshop",
+      "type": "Music",
+      "date": "2025-08-22",
+      "location": "Bandra West, Mumbai",
+      "host": "Strings Academy",
+      "description": "Learn the basics of guitar playing with hands-on guidance from experienced instructors. Guitars available on-site."
+    },
+    {
+      "id": 3,
+      "title": "Sunset Run Club",
+      "type": "Fitness",
+      "date": "2025-09-01",
+      "location": "Marine Drive, Mumbai",
+      "host": "RunSquad India",
+      "description": "A 5K sunset run along the iconic Marine Drive. Warm-up, cool-down, and post-run snacks included. All paces welcome."
+    },
+    {
+      "id": 4,
+      "title": "Jazz Night Under the Stars",
+      "type": "Music",
+      "date": "2025-09-05",
+      "location": "Hauz Khas Village, Delhi",
+      "host": "Delhi Jazz Collective",
+      "description": "An enchanting evening of live jazz performances in a rooftop setting. Featuring both established and emerging jazz artists."
+    },
+    {
+      "id": 5,
+      "title": "HIIT Bootcamp Challenge",
+      "type": "Fitness",
+      "date": "2025-09-10",
+      "location": "Lalbagh Garden, Bangalore",
+      "host": "FitCrew BLR",
+      "description": "High-intensity interval training in the great outdoors. Push your limits with our certified trainers. Bring water and a towel!"
+    },
+    {
+      "id": 6,
+      "title": "Acoustic Open Mic Night",
+      "type": "Music",
+      "date": "2025-09-14",
+      "location": "Koramangala, Bangalore",
+      "host": "Sound Garden Café",
+      "description": "Grab your guitar, your voice, or your ukulele and perform live! A supportive community celebrating raw, unplugged talent."
+    },
+    {
+      "id": 7,
+      "title": "Morning Zumba Fiesta",
+      "type": "Fitness",
+      "date": "2025-09-18",
+      "location": "Juhu Beach, Mumbai",
+      "host": "Zumba with Priya",
+      "description": "Dance your way to fitness with this high-energy Zumba session right on the beach. No experience needed — just bring your energy!"
+    },
+    {
+      "id": 8,
+      "title": "Classical Sitar Recital",
+      "type": "Music",
+      "date": "2025-09-22",
+      "location": "India Habitat Centre, Delhi",
+      "host": "Raga Foundation",
+      "description": "An intimate evening of Indian classical sitar music, performed by award-winning artists. Experience the magic of ragas in a serene setting."
+    }
+  ]
+}

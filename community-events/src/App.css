@@ -1,0 +1,4 @@
+/* App-level layout — all styling lives in index.css design system */
+#root {
+  min-height: 100vh;
+}
